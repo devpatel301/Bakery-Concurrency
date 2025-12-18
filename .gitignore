@@ -1,0 +1,20 @@
+# Build output
+bakery
+*.o
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+
+# Debug
+core
+*.dSYM/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test files
+*.txt
